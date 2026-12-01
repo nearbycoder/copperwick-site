@@ -1,10 +1,13 @@
-# Copperwick
+# Copperwick Website
 
-**A private budget that lives on your computer. Pay once.**
+**A private budget that lives on your computer. Free, open source (MIT), and no account required.**
 
-This repository holds the built website for Copperwick (published at
-<https://nearbycoder.github.io/copperwick-site/>) and the downloadable installers, attached to
-[Releases](https://github.com/nearbycoder/copperwick-site/releases). The app's source is private.
+This repository hosts the static website published via GitHub Pages at
+<https://nearbycoder.github.io/copperwick-site/> and the signed `update-manifest.json` feed.
 
-Builds are pre-releases until code signing is set up; the
-[download page](https://nearbycoder.github.io/copperwick-site/download/) explains how to open them.
+The app's full Rust source code, documentation, issue tracker, and current releases live in the
+main repository at **[github.com/nearbycoder/copperwick](https://github.com/nearbycoder/copperwick)**.
+Download the latest builds from
+[github.com/nearbycoder/copperwick/releases/latest](https://github.com/nearbycoder/copperwick/releases/latest).
+
+*(The historical `v1.0.0` pre-release in this repository's Releases is preserved for continuity only.)*

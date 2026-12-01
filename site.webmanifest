@@ -1,7 +1,7 @@
 {
   "name": "Copperwick",
   "short_name": "Copperwick",
-  "description": "Private, pay-once budgeting for Mac, Windows and Linux.",
+  "description": "Free, open-source private budgeting for Mac, Windows and Linux.",
   "start_url": "/copperwick-site/",
   "scope": "/copperwick-site/",
   "display": "browser",
