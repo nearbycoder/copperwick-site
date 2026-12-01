@@ -1,0 +1,28 @@
+{
+  "name": "Copperwick",
+  "short_name": "Copperwick",
+  "description": "Private, pay-once budgeting for Mac, Windows and Linux.",
+  "start_url": "/copperwick-site/",
+  "scope": "/copperwick-site/",
+  "display": "browser",
+  "background_color": "#f6f0e4",
+  "theme_color": "#b4643a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
